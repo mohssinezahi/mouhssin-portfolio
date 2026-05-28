@@ -1023,15 +1023,15 @@ export default function App() {
                     <Mail className="h-4 w-4" />
                     Email
                   </a>
-                  <a href="tel:+212708895464" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
+                  <a href="tel:+212689077974" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
                     <Phone className="h-4 w-4" />
                     Phone
                   </a>
-                  <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
+                  <a href="https://github.com/mohssinezahi" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
                     <ExternalLink className="h-4 w-4" />
                     GitHub
                   </a>
-                  <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
+                  <a href="https://www.linkedin.com/in/mouhssin-ez-zahy-599195329" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950 px-5 py-3 font-bold text-slate-100 transition hover:border-sky-400 hover:text-sky-300">
                     <ExternalLink className="h-4 w-4" />
                     LinkedIn
                   </a>
